@@ -322,6 +322,21 @@ section {
     background-color: var(--bg-beige);
 }
 
+/* Promotional Poster */
+.promotional-poster {
+    max-width: 1000px;
+    margin: 0 auto 4rem;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px var(--shadow);
+}
+
+.promotional-poster img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
 .products-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -340,6 +355,94 @@ section {
 .product-card:hover {
     transform: translateY(-10px);
     box-shadow: 0 10px 30px var(--shadow-hover);
+}
+
+/* Product Carousel */
+.product-carousel {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+}
+
+.carousel-images {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.carousel-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    cursor: pointer;
+}
+
+.carousel-image.active {
+    opacity: 1;
+}
+
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(255, 255, 255, 0.9);
+    color: var(--text-brown);
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    cursor: pointer;
+    z-index: 10;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.carousel-btn:hover {
+    background-color: var(--accent-gold);
+    color: white;
+    transform: translateY(-50%) scale(1.1);
+}
+
+.carousel-btn.prev {
+    left: 10px;
+}
+
+.carousel-btn.next {
+    right: 10px;
+}
+
+.carousel-dots {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+    z-index: 10;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.6);
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.dot.active,
+.dot:hover {
+    background-color: var(--accent-gold);
+    transform: scale(1.2);
 }
 
 .product-image {
@@ -402,6 +505,11 @@ section {
 .builtin-card:hover {
     transform: translateY(-10px);
     box-shadow: 0 10px 30px var(--shadow-hover);
+}
+
+/* Support both carousel and regular images in built-ins */
+.builtin-card .product-carousel {
+    height: 280px;
 }
 
 .builtin-image {
@@ -519,26 +627,55 @@ section {
 
 .features-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 2.5rem;
+    justify-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Make the last card centered if odd number */
+.features-grid::after {
+    content: '';
+    grid-column: span 2;
 }
 
 .feature-card {
-    text-align: center;
-    padding: 2rem;
-    background-color: var(--bg-cream);
+    background-color: var(--bg-white);
     border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px var(--shadow);
     transition: var(--transition);
+    max-width: 400px;
+    width: 100%;
 }
 
 .feature-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 25px var(--shadow);
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px var(--shadow-hover);
 }
 
-.feature-icon {
-    font-size: 3rem;
-    margin-bottom: 1rem;
+.feature-image {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    border-radius: 15px 15px 0 0;
+}
+
+.feature-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.feature-card:hover .feature-image img {
+    transform: scale(1.1);
+}
+
+.feature-content {
+    padding: 2rem;
+    text-align: center;
 }
 
 .feature-title {

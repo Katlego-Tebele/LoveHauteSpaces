@@ -51,8 +51,9 @@ Open `index.html` in your browser and verify:
 
 **Contact Section:**
 - [ ] Contact information displays correctly
-- [ ] Phone number: 065 145 3814 ✓
+- [ ] Phone number: 065 500 8576 ✓
 - [ ] Email: sthandwa28@icloud.com ✓
+- [ ] Instagram: @love.haute.spaces ✓
 - [ ] TikTok: @love.haute.spaces ✓
 - [ ] Contact form displays all fields
 - [ ] "Chat With Us on WhatsApp" button visible
@@ -172,8 +173,9 @@ Open `index.html` in your browser and verify:
 **Check Your Business Information:**
 - [ ] Business name: "Love Haute Spaces" appears everywhere
 - [ ] Tagline: "Beautiful Spaces, Beautiful Living" displays
-- [ ] WhatsApp number: 065 145 3814 (correct)
+- [ ] WhatsApp number: 065 500 8576 (correct)
 - [ ] Email: sthandwa28@icloud.com (correct)
+- [ ] Instagram: @love.haute.spaces (correct)
 - [ ] TikTok: @love.haute.spaces (correct)
 
 **Check All Text Content:**

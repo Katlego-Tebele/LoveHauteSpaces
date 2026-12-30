@@ -113,8 +113,9 @@ A complete, professional, ready-to-deploy website for your furniture business.
 
 ### 8. Contact Section
 - ✅ **Contact Information Display:**
-  - WhatsApp: 065 145 3814 (clickable)
+  - WhatsApp: 065 500 8576 (clickable)
   - Email: sthandwa28@icloud.com (clickable)
+  - Instagram: @love.haute.spaces (clickable, opens in new tab)
   - TikTok: @love.haute.spaces (clickable, opens in new tab)
 - ✅ **Contact Form:**
   - Full Name field

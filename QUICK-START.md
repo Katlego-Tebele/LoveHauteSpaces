@@ -88,8 +88,9 @@ Your website has:
 
 The website includes your actual contact details:
 
-- **WhatsApp:** 065 145 3814 ✅
-- **Email:** sthandwa28@icloud.com ✅  
+- **WhatsApp:** 065 500 8576 ✅
+- **Email:** sthandwa28@icloud.com ✅
+- **Instagram:** @love.haute.spaces ✅  
 - **TikTok:** @love.haute.spaces ✅
 - **Tagline:** Beautiful Spaces, Beautiful Living ✅
 
@@ -197,7 +198,8 @@ Your professional furniture website is ready to:
 
 **Business Contact:**
 - Email: sthandwa28@icloud.com
-- WhatsApp: 065 145 3814
+- WhatsApp: 065 500 8576
+- Instagram: @love.haute.spaces
 
 ---
 

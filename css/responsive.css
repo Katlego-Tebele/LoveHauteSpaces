@@ -33,6 +33,17 @@
         grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
         gap: 2rem;
     }
+
+    /* Features - Better layout for tablet */
+    .features-grid {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2rem;
+    }
+
+    .feature-image {
+        height: 200px;
+    }
+}
 }
 
 /* Mobile Landscape & Small Tablet */
@@ -149,8 +160,35 @@
     }
 
     .product-image,
-    .builtin-image {
+    .builtin-image,
+    .product-carousel,
+    .builtin-card .product-carousel {
         height: 250px;
+    }
+
+    /* Carousel controls for mobile */
+    .carousel-btn {
+        width: 35px;
+        height: 35px;
+        font-size: 1rem;
+    }
+
+    .carousel-btn.prev {
+        left: 5px;
+    }
+
+    .carousel-btn.next {
+        right: 5px;
+    }
+
+    .dot {
+        width: 8px;
+        height: 8px;
+    }
+
+    /* Promotional Poster */
+    .promotional-poster {
+        margin-bottom: 3rem;
     }
 
     /* Gallery */
@@ -178,7 +216,19 @@
         gap: 2rem;
     }
 
+    .features-grid::after {
+        display: none;
+    }
+
     .feature-card {
+        max-width: 100%;
+    }
+
+    .feature-image {
+        height: 200px;
+    }
+
+    .feature-content {
         padding: 1.5rem;
     }
 
@@ -313,8 +363,8 @@
     }
 
     /* Features */
-    .feature-icon {
-        font-size: 2.5rem;
+    .feature-image {
+        height: 180px;
     }
 
     .feature-title {
@@ -433,6 +483,22 @@
     .product-image,
     .builtin-image {
         height: 220px;
+    }
+
+    .product-carousel,
+    .builtin-card .product-carousel {
+        height: 220px;
+    }
+
+    .carousel-btn {
+        width: 30px;
+        height: 30px;
+        font-size: 0.9rem;
+    }
+
+    .dot {
+        width: 7px;
+        height: 7px;
     }
 
     .gallery-item {

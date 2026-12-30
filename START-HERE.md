@@ -68,8 +68,9 @@ Your website includes:
 ✅ **Professional Design** - luxury furniture brand look  
 
 **Your contact info is already included:**
-- ☎️ WhatsApp: 065 145 3814
+- ☎️ WhatsApp: 065 500 8576
 - ✉️ Email: sthandwa28@icloud.com
+- 📷 Instagram: @love.haute.spaces
 - 📱 TikTok: @love.haute.spaces
 - 💫 Tagline: Beautiful Spaces, Beautiful Living
 
@@ -161,7 +162,8 @@ The website will work without photos, but for BEST results:
 ### Still Stuck?
 **Your Contact:**
 - Email: sthandwa28@icloud.com
-- WhatsApp: 065 145 3814
+- WhatsApp: 065 500 8576
+- Instagram: @love.haute.spaces
 
 ---
 

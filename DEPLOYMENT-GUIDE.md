@@ -237,7 +237,7 @@ No additional setup needed!
 - Check image paths in `index.html`
 
 ### WhatsApp Links Not Working:
-- Test the link format: `https://wa.me/27651453814`
+- Test the link format: `https://wa.me/27655008576`
 - Ensure the phone number is correct
 - Try opening in a different browser
 

@@ -69,27 +69,39 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Gallery images data - organized by category
     const galleryImages = [
-        // Upholstered Furniture
-        { src: 'images/gallery/Headboards.jpeg', category: 'upholstered', alt: 'Elegant Upholstered Headboard' },
-        { src: 'images/gallery/ottamans.webp', category: 'upholstered', alt: 'Stylish Ottoman' },
-        { src: 'images/gallery/sidetatble.jpg', category: 'upholstered', alt: 'Modern Side Table' },
-        { src: 'images/gallery/drawer-1.jpg', category: 'upholstered', alt: 'Chest of Drawers' },
+        // Upholstered Furniture - Headboards
+        { src: 'images/headboard-1.jpeg', category: 'upholstered', alt: 'Elegant Upholstered Headboard 1' },
+        { src: 'images/headboard-2.jpeg', category: 'upholstered', alt: 'Elegant Upholstered Headboard 2' },
+        
+        // Upholstered Furniture - Ottomans
+        { src: 'images/ottoman-1.jpeg', category: 'upholstered', alt: 'Stylish Ottoman 1' },
+        { src: 'images/ottoman-2.jpeg', category: 'upholstered', alt: 'Stylish Ottoman 2' },
+        { src: 'images/ottoman-3.jpeg', category: 'upholstered', alt: 'Stylish Ottoman 3' },
+        
+        // Upholstered Furniture - Side Tables
+        { src: 'images/bedside-table.jpeg', category: 'upholstered', alt: 'Modern Side Table 1' },
+        { src: 'images/bedside-table-2.jpeg', category: 'upholstered', alt: 'Modern Side Table 2' },
+        { src: 'images/bedside-table-3.jpeg', category: 'upholstered', alt: 'Modern Side Table 3' },
+        
+        // Upholstered Furniture - Chest of Drawers
+        { src: 'images/chest-of-drawers-1.jpeg', category: 'upholstered', alt: 'Chest of Drawers 1' },
+        { src: 'images/chest-of-drawers-2.jpeg', category: 'upholstered', alt: 'Chest of Drawers 2' },
+        { src: 'images/chest-of-drawers-3.jpeg', category: 'upholstered', alt: 'Chest of Drawers 3' },
         
         // Kitchens
-        { src: 'images/gallery/Kitchens.jpeg', category: 'kitchens', alt: 'Custom Kitchen Cabinetry' },
+        { src: 'images/kitchen-1.jpeg', category: 'kitchens', alt: 'Custom Kitchen Cabinetry' },
         
         // Bathroom Vanities
-        { src: 'images/gallery/bathroomvanitity.webp', category: 'bathroom', alt: 'Bathroom Vanity Unit' },
+        { src: 'images/bathroom-1.jpeg', category: 'bathroom', alt: 'Bathroom Vanity Unit 1' },
+        { src: 'images/bathroom-2.jpeg', category: 'bathroom', alt: 'Bathroom Vanity Unit 2' },
         
         // Custom Cabinets (TV Stands, Office Cabinets)
         { src: 'images/gallery/TVStands.jpeg', category: 'cabinets', alt: 'Modern TV Stand' },
         { src: 'images/gallery/OfficeCabinets.jpg', category: 'cabinets', alt: 'Custom Office Cabinet' },
         
         // Wardrobes
-        { src: 'images/gallery/wardrobe-1.jpg', category: 'wardrobes', alt: 'Custom Wardrobe Design' },
-        
-        // Additional photo
-        { src: 'images/gallery/ll.png', category: 'upholstered', alt: 'Love Haute Spaces Furniture' }
+        { src: 'images/wardrobe-1.jpeg', category: 'wardrobes', alt: 'Custom Wardrobe Design 1' },
+        { src: 'images/wardrobe-2.jpeg', category: 'wardrobes', alt: 'Custom Wardrobe Design 2' }
     ];
 
     // Load gallery images
@@ -186,6 +198,110 @@ document.addEventListener('DOMContentLoaded', function() {
     loadGallery();
 
     // ==========================
+    // PRODUCT CAROUSEL
+    // ==========================
+
+    function initCarousels() {
+        const carousels = document.querySelectorAll('.product-carousel');
+        
+        carousels.forEach(carousel => {
+            const images = carousel.querySelectorAll('.carousel-image');
+            const dots = carousel.querySelectorAll('.dot');
+            const prevBtn = carousel.querySelector('.prev');
+            const nextBtn = carousel.querySelector('.next');
+            let currentIndex = 0;
+
+            // Only initialize if there are multiple images
+            if (images.length <= 1) {
+                // Hide navigation for single image
+                if (prevBtn) prevBtn.style.display = 'none';
+                if (nextBtn) nextBtn.style.display = 'none';
+                carousel.querySelector('.carousel-dots').style.display = 'none';
+                return;
+            }
+
+            function showImage(index) {
+                // Remove active class from all images and dots
+                images.forEach(img => img.classList.remove('active'));
+                dots.forEach(dot => dot.classList.remove('active'));
+                
+                // Add active class to current image and dot
+                images[index].classList.add('active');
+                dots[index].classList.add('active');
+            }
+
+            function nextImage() {
+                currentIndex = (currentIndex + 1) % images.length;
+                showImage(currentIndex);
+            }
+
+            function prevImage() {
+                currentIndex = (currentIndex - 1 + images.length) % images.length;
+                showImage(currentIndex);
+            }
+
+            // Event listeners for buttons
+            if (nextBtn) {
+                nextBtn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    nextImage();
+                });
+            }
+
+            if (prevBtn) {
+                prevBtn.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    prevImage();
+                });
+            }
+
+            // Event listeners for dots
+            dots.forEach((dot, index) => {
+                dot.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    currentIndex = index;
+                    showImage(currentIndex);
+                });
+            });
+
+            // Click on image to open lightbox
+            images.forEach((img) => {
+                img.addEventListener('click', () => {
+                    openLightbox(img.src, img.alt);
+                });
+            });
+
+            // Touch support for mobile swipe
+            let touchStartX = 0;
+            let touchEndX = 0;
+
+            carousel.addEventListener('touchstart', (e) => {
+                touchStartX = e.changedTouches[0].screenX;
+            }, { passive: true });
+
+            carousel.addEventListener('touchend', (e) => {
+                touchEndX = e.changedTouches[0].screenX;
+                handleSwipe();
+            }, { passive: true });
+
+            function handleSwipe() {
+                if (touchEndX < touchStartX - 50) {
+                    nextImage();
+                }
+                if (touchEndX > touchStartX + 50) {
+                    prevImage();
+                }
+            }
+
+            // Auto-advance carousel (optional - commented out by default)
+            // setInterval(nextImage, 5000);
+        });
+    }
+
+    // Initialize carousels on page load
+    initCarousels();
+
+    // ==========================
     // LIGHTBOX
     // ==========================
 
@@ -256,7 +372,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 `*Message:*%0A${encodeURIComponent(message)}`;
 
             // Open WhatsApp with pre-filled message
-            window.open(`https://wa.me/27651453814?text=${whatsappMessage}`, '_blank');
+            window.open(`https://wa.me/27655008576?text=${whatsappMessage}`, '_blank');
 
             // Reset form
             contactForm.reset();

@@ -122,8 +122,9 @@ The website is designed to showcase **YOUR actual furniture and projects**. Foll
 
 ### **Update Business Information**
 Edit `index.html` to update:
-- WhatsApp number (currently: 065 145 3814)
+- WhatsApp number (currently: 065 500 8576)
 - Email address (currently: sthandwa28@icloud.com)
+- Instagram handle (currently: @love.haute.spaces)
 - TikTok handle (currently: @love.haute.spaces)
 
 ### **Change Colors**
@@ -176,8 +177,9 @@ Tested and working on:
 ## 📞 Contact & Support
 
 **Business:** Love Haute Spaces  
-**WhatsApp:** 065 145 3814  
+**WhatsApp:** 065 500 8576  
 **Email:** sthandwa28@icloud.com  
+**Instagram:** @love.haute.spaces  
 **TikTok:** @love.haute.spaces  
 
 **Tagline:** Beautiful Spaces, Beautiful Living.

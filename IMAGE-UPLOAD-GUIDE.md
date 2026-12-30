@@ -246,6 +246,6 @@ Once you've added your images:
 
 **Need Help?**  
 Contact: sthandwa28@icloud.com  
-WhatsApp: 065 145 3814
+WhatsApp: 065 500 8576
 
 **Beautiful Spaces, Beautiful Living.** ✨
