@@ -207,3 +207,6 @@ The website embodies luxury furniture design principles:
 **Version:** 1.0  
 **Last Updated:** November 2026  
 **Built for:** Love Haute Spaces
+
+
+<!-- Trigger website redeployment - 31 December 2026 -->
