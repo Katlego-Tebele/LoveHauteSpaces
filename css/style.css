@@ -336,7 +336,7 @@ section {
 .about-slogan {
     font-size: 1.35rem;
     line-height: 1.8;
-    color: #A88A4D;
+    color: var(--text-brown);
     text-align: center;
     margin-top: 2rem;
     margin-bottom: 0;
