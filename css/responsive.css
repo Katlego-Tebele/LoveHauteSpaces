@@ -93,9 +93,53 @@
     }
 
     /* About Section */
-    .about-content {
-        grid-template-columns: 1fr;
-        gap: 3rem;
+    .about-main-title {
+        font-size: 2.5rem;
+    }
+
+    .about-intro {
+        font-size: 1.15rem;
+    }
+
+    .about-details {
+        font-size: 1.05rem;
+    }
+
+    .about-features-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+
+    .about-feature-card {
+        padding: 1.5rem 1.25rem;
+    }
+
+    .about-feature-icon {
+        width: 72px;
+        height: 72px;
+        margin-bottom: 1rem;
+    }
+
+    .about-feature-icon svg {
+        width: 38px;
+        height: 38px;
+    }
+
+    .about-feature-title {
+        font-size: 1.2rem;
+        margin-bottom: 0.6rem;
+    }
+
+    .about-feature-description {
+        font-size: 0.94rem;
+    }
+
+    .about-cta-title {
+        font-size: 1.8rem;
+    }
+
+    .about-cta-text {
+        font-size: 1.05rem;
     }
 
     /* Products & Built-ins */
@@ -210,17 +254,62 @@
     }
 
     /* About Section */
-    .about-content {
-        grid-template-columns: 1fr;
-        gap: 2.5rem;
+    .about-main-title {
+        font-size: 2.2rem;
     }
 
-    .about-description {
-        font-size: 1.05rem;
+    .about-intro {
+        font-size: 1.1rem;
     }
 
-    .about-tagline {
-        font-size: 1.3rem;
+    .about-details {
+        font-size: 1rem;
+    }
+
+    .about-features-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.15rem;
+    }
+
+    .about-feature-card {
+        padding: 1.4rem 1.15rem;
+    }
+
+    .about-feature-icon {
+        width: 68px;
+        height: 68px;
+        margin-bottom: 0.95rem;
+    }
+
+    .about-feature-icon svg {
+        width: 36px;
+        height: 36px;
+    }
+
+    .about-feature-title {
+        font-size: 1.12rem;
+        margin-bottom: 0.55rem;
+    }
+
+    .about-feature-description {
+        font-size: 0.91rem;
+    }
+
+    .about-cta {
+        padding: 2.5rem 1.5rem;
+    }
+
+    .about-cta-title {
+        font-size: 1.6rem;
+    }
+
+    .about-cta-text {
+        font-size: 1rem;
+    }
+
+    .btn-about-cta {
+        padding: 1rem 2.5rem;
+        font-size: 1rem;
     }
 
     /* Promotional Poster */
@@ -434,6 +523,70 @@
         margin-bottom: 2rem;
     }
 
+    /* About Section */
+    .about-main-title {
+        font-size: 1.9rem;
+    }
+
+    .about-content-text {
+        margin-bottom: 2.25rem;
+    }
+
+    .about-intro {
+        font-size: 1.05rem;
+    }
+
+    .about-details {
+        font-size: 0.95rem;
+    }
+
+    .about-features-grid {
+        grid-template-columns: 1fr;
+        gap: 1.15rem;
+        margin-bottom: 2.25rem;
+    }
+
+    .about-feature-card {
+        padding: 1.4rem 1.15rem;
+    }
+
+    .about-feature-icon {
+        width: 64px;
+        height: 64px;
+        margin-bottom: 0.9rem;
+    }
+
+    .about-feature-icon svg {
+        width: 34px;
+        height: 34px;
+    }
+
+    .about-feature-title {
+        font-size: 1.08rem;
+        margin-bottom: 0.55rem;
+    }
+
+    .about-feature-description {
+        font-size: 0.89rem;
+    }
+
+    .about-cta {
+        padding: 2rem 1.5rem;
+    }
+
+    .about-cta-title {
+        font-size: 1.5rem;
+    }
+
+    .about-cta-text {
+        font-size: 0.95rem;
+    }
+
+    .btn-about-cta {
+        padding: 0.9rem 2rem;
+        font-size: 0.95rem;
+    }
+
     /* Buttons */
     .btn {
         padding: 0.8rem 1.5rem;
@@ -615,6 +768,29 @@
     .btn {
         max-width: 260px;
     }
+
+    /* About Section */
+    .about-main-title {
+        font-size: 1.8rem;
+    }
+
+    .about-intro {
+        font-size: 1rem;
+    }
+
+    .about-feature-icon {
+        width: 62px;
+        height: 62px;
+    }
+
+    .about-feature-icon svg {
+        width: 33px;
+        height: 33px;
+    }
+
+    .about-cta-title {
+        font-size: 1.4rem;
+    }
 }
 
 /* iPhone SE, iPhone 12 Mini (375px) */
@@ -640,6 +816,56 @@
     .product-carousel,
     .builtin-card .product-carousel {
         height: 220px;
+    }
+
+    /* About Section */
+    .about-main-title {
+        font-size: 1.75rem;
+    }
+
+    .about-intro {
+        font-size: 0.98rem;
+    }
+
+    .about-details {
+        font-size: 0.9rem;
+    }
+
+    .about-feature-card {
+        padding: 1.3rem 1.05rem;
+    }
+
+    .about-feature-icon {
+        width: 60px;
+        height: 60px;
+        margin-bottom: 0.85rem;
+    }
+
+    .about-feature-icon svg {
+        width: 32px;
+        height: 32px;
+    }
+
+    .about-feature-title {
+        font-size: 1.04rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .about-feature-description {
+        font-size: 0.87rem;
+    }
+
+    .about-cta {
+        padding: 1.75rem 1.25rem;
+    }
+
+    .about-cta-title {
+        font-size: 1.35rem;
+    }
+
+    .btn-about-cta {
+        padding: 0.85rem 1.75rem;
+        font-size: 0.9rem;
     }
 }
 
@@ -727,6 +953,73 @@
     .feature-image {
         height: 160px;
     }
+
+    /* About Section */
+    .about-main-title {
+        font-size: 1.65rem;
+    }
+
+    .about-label {
+        font-size: 0.85rem;
+    }
+
+    .about-intro {
+        font-size: 0.95rem;
+    }
+
+    .about-details {
+        font-size: 0.88rem;
+    }
+
+    .about-features-grid {
+        gap: 1rem;
+    }
+
+    .about-feature-card {
+        padding: 1.2rem 0.95rem;
+    }
+
+    .about-feature-icon {
+        width: 58px;
+        height: 58px;
+        margin-bottom: 0.8rem;
+    }
+
+    .about-feature-icon svg {
+        width: 30px;
+        height: 30px;
+    }
+
+    .about-feature-title {
+        font-size: 1rem;
+        margin-bottom: 0.48rem;
+    }
+
+    .about-feature-description {
+        font-size: 0.84rem;
+    }
+
+    .about-cta {
+        padding: 1.5rem 1rem;
+    }
+
+    .about-cta-title {
+        font-size: 1.25rem;
+    }
+
+    .about-cta-text {
+        font-size: 0.9rem;
+    }
+
+    .btn-about-cta {
+        padding: 0.8rem 1.5rem;
+        font-size: 0.85rem;
+    }
+
+    .btn-about-cta svg {
+        width: 20px;
+        height: 20px;
+    }
 }
 
 /* iPhone SE (1st gen) and very small devices (320px) */
@@ -778,6 +1071,81 @@
 
     .feature-image {
         height: 140px;
+    }
+
+    /* About Section */
+    .about-main-title {
+        font-size: 1.5rem;
+    }
+
+    .about-label {
+        font-size: 0.8rem;
+        letter-spacing: 1.5px;
+    }
+
+    .about-content-text {
+        margin-bottom: 1.85rem;
+    }
+
+    .about-intro {
+        font-size: 0.9rem;
+    }
+
+    .about-details {
+        font-size: 0.85rem;
+    }
+
+    .about-features-grid {
+        gap: 0.9rem;
+        margin-bottom: 1.85rem;
+    }
+
+    .about-feature-card {
+        padding: 1.1rem 0.85rem;
+    }
+
+    .about-feature-icon {
+        width: 56px;
+        height: 56px;
+        margin-bottom: 0.75rem;
+    }
+
+    .about-feature-icon svg {
+        width: 29px;
+        height: 29px;
+    }
+
+    .about-feature-title {
+        font-size: 0.95rem;
+        margin-bottom: 0.45rem;
+    }
+
+    .about-feature-description {
+        font-size: 0.81rem;
+    }
+
+    .about-cta {
+        padding: 1.25rem 0.75rem;
+        border-radius: 15px;
+    }
+
+    .about-cta-title {
+        font-size: 1.15rem;
+    }
+
+    .about-cta-text {
+        font-size: 0.85rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .btn-about-cta {
+        padding: 0.75rem 1.25rem;
+        font-size: 0.8rem;
+    }
+
+    .btn-about-cta svg {
+        width: 18px;
+        height: 18px;
     }
 
     .footer-logo {
