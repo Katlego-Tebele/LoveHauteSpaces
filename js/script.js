@@ -108,15 +108,31 @@ document.addEventListener('DOMContentLoaded', function() {
     function loadGallery() {
         galleryGrid.innerHTML = '';
         
+        // Determine initial visible count based on screen width
+        let initialVisibleCount = getInitialVisibleCount();
+        
         galleryImages.forEach((image, index) => {
             const galleryItem = document.createElement('div');
             galleryItem.className = `gallery-item ${image.category}`;
             galleryItem.setAttribute('data-category', image.category);
             
+            // Add initially-hidden class to items beyond the initial count
+            if (index >= initialVisibleCount) {
+                galleryItem.classList.add('initially-hidden');
+            }
+            
             const img = document.createElement('img');
             img.src = image.src;
             img.alt = image.alt;
-            img.loading = 'lazy';
+            
+            // Lazy load only hidden images
+            if (index >= initialVisibleCount) {
+                img.setAttribute('data-src', image.src);
+                img.src = ''; // Empty src for lazy loading
+                img.loading = 'lazy';
+            } else {
+                img.loading = 'lazy';
+            }
             
             // Handle image load errors - show placeholder
             img.onerror = function() {
@@ -128,7 +144,92 @@ document.addEventListener('DOMContentLoaded', function() {
             
             galleryGrid.appendChild(galleryItem);
         });
+        
+        // Show/hide View More button based on image count
+        updateViewMoreButton();
     }
+    
+    // Get initial visible count based on screen width
+    function getInitialVisibleCount() {
+        const width = window.innerWidth;
+        if (width < 768) {
+            return 4; // Mobile: 4 images
+        } else {
+            return 6; // Tablet and Desktop: 6 images
+        }
+    }
+    
+    // Update View More button visibility
+    function updateViewMoreButton() {
+        const viewMoreBtn = document.getElementById('viewMoreBtn');
+        const hiddenItems = document.querySelectorAll('.gallery-item.initially-hidden');
+        
+        if (hiddenItems.length > 0) {
+            viewMoreBtn.style.display = 'inline-flex';
+        } else {
+            viewMoreBtn.style.display = 'none';
+        }
+    }
+    
+    // View More/Less functionality
+    const viewMoreBtn = document.getElementById('viewMoreBtn');
+    let isExpanded = false;
+    
+    if (viewMoreBtn) {
+        viewMoreBtn.addEventListener('click', () => {
+            const hiddenItems = document.querySelectorAll('.gallery-item.initially-hidden');
+            const gallerySection = document.getElementById('gallery');
+            
+            if (!isExpanded) {
+                // Expand: Show hidden items
+                hiddenItems.forEach((item, index) => {
+                    // Lazy load images
+                    const img = item.querySelector('img');
+                    if (img.hasAttribute('data-src')) {
+                        img.src = img.getAttribute('data-src');
+                        img.removeAttribute('data-src');
+                    }
+                    
+                    setTimeout(() => {
+                        item.classList.add('show');
+                    }, index * 50); // Stagger animation
+                });
+                
+                viewMoreBtn.querySelector('.view-more-text').textContent = 'View Less';
+                viewMoreBtn.classList.add('expanded');
+                isExpanded = true;
+            } else {
+                // Collapse: Hide items and scroll to gallery
+                hiddenItems.forEach(item => {
+                    item.classList.remove('show');
+                });
+                
+                viewMoreBtn.querySelector('.view-more-text').textContent = 'View More';
+                viewMoreBtn.classList.remove('expanded');
+                isExpanded = false;
+                
+                // Smooth scroll to gallery section
+                setTimeout(() => {
+                    gallerySection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }, 300);
+            }
+        });
+    }
+    
+    // Update on window resize
+    let resizeTimer;
+    window.addEventListener('resize', () => {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(() => {
+            // Only reload if crossing breakpoint
+            const currentVisibleCount = getInitialVisibleCount();
+            const currentlyVisible = document.querySelectorAll('.gallery-item:not(.initially-hidden)').length;
+            
+            if (currentVisibleCount !== currentlyVisible && !isExpanded) {
+                loadGallery();
+            }
+        }, 250);
+    });
 
     // Create placeholder for missing images
     function createPlaceholder(text) {
@@ -176,14 +277,33 @@ document.addEventListener('DOMContentLoaded', function() {
             filterButtons.forEach(btn => btn.classList.remove('active'));
             button.classList.add('active');
             
+            // Reset expansion state when filtering
+            isExpanded = false;
+            viewMoreBtn.querySelector('.view-more-text').textContent = 'View More';
+            viewMoreBtn.classList.remove('expanded');
+            
             // Filter gallery items
             const galleryItems = document.querySelectorAll('.gallery-item');
+            let visibleCount = 0;
+            const initialLimit = getInitialVisibleCount();
+            
             galleryItems.forEach(item => {
-                if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                const itemCategory = item.getAttribute('data-category');
+                const matchesFilter = filter === 'all' || itemCategory === filter;
+                
+                if (matchesFilter) {
                     item.classList.remove('hidden');
-                    setTimeout(() => {
-                        item.style.opacity = '1';
-                    }, 10);
+                    item.style.opacity = '1';
+                    
+                    // Apply initially-hidden class based on count
+                    if (visibleCount >= initialLimit) {
+                        item.classList.add('initially-hidden');
+                        item.classList.remove('show');
+                    } else {
+                        item.classList.remove('initially-hidden');
+                        item.classList.remove('show');
+                    }
+                    visibleCount++;
                 } else {
                     item.style.opacity = '0';
                     setTimeout(() => {
@@ -191,6 +311,16 @@ document.addEventListener('DOMContentLoaded', function() {
                     }, 300);
                 }
             });
+            
+            // Update View More button visibility
+            setTimeout(() => {
+                const hiddenItems = document.querySelectorAll('.gallery-item:not(.hidden).initially-hidden');
+                if (hiddenItems.length > 0) {
+                    viewMoreBtn.style.display = 'inline-flex';
+                } else {
+                    viewMoreBtn.style.display = 'none';
+                }
+            }, 350);
         });
     });
 

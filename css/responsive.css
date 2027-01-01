@@ -482,6 +482,16 @@
         height: 280px;
     }
 
+    /* View More Button - Mobile */
+    .btn-view-more {
+        padding: 0.85rem 2.5rem;
+        font-size: 1rem;
+    }
+
+    .gallery-view-more-container {
+        margin-top: 2.5rem;
+    }
+
     /* Features */
     .feature-image {
         height: 180px;
@@ -698,6 +708,20 @@
 
     .gallery-item {
         height: 250px;
+    }
+
+    /* View More Button - Very Small Screens */
+    .btn-view-more {
+        padding: 0.75rem 2rem;
+        font-size: 0.9rem;
+    }
+
+    .gallery-view-more-container {
+        margin-top: 2rem;
+    }
+
+    .view-more-icon {
+        font-size: 1.1rem;
     }
 
     .feature-image {
