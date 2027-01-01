@@ -93,6 +93,10 @@
     }
 
     /* About Section */
+    .about {
+        padding: 3.5rem 0;
+    }
+
     .about-main-title {
         font-size: 2.5rem;
     }
@@ -103,6 +107,11 @@
 
     .about-details {
         font-size: 1.05rem;
+    }
+
+    .about-slogan {
+        font-size: 1.25rem;
+        margin-top: 1.75rem;
     }
 
     .about-features-grid {
@@ -254,6 +263,10 @@
     }
 
     /* About Section */
+    .about {
+        padding: 3rem 0;
+    }
+
     .about-main-title {
         font-size: 2.2rem;
     }
@@ -264,6 +277,11 @@
 
     .about-details {
         font-size: 1rem;
+    }
+
+    .about-slogan {
+        font-size: 1.18rem;
+        margin-top: 1.5rem;
     }
 
     .about-features-grid {
@@ -524,12 +542,16 @@
     }
 
     /* About Section */
+    .about {
+        padding: 2.5rem 0;
+    }
+
     .about-main-title {
         font-size: 1.9rem;
     }
 
     .about-content-text {
-        margin-bottom: 2.25rem;
+        margin-bottom: 1.5rem;
     }
 
     .about-intro {
@@ -538,6 +560,11 @@
 
     .about-details {
         font-size: 0.95rem;
+    }
+
+    .about-slogan {
+        font-size: 1.12rem;
+        margin-top: 1.35rem;
     }
 
     .about-features-grid {
@@ -770,12 +797,21 @@
     }
 
     /* About Section */
+    .about {
+        padding: 2.25rem 0;
+    }
+
     .about-main-title {
         font-size: 1.8rem;
     }
 
     .about-intro {
         font-size: 1rem;
+    }
+
+    .about-slogan {
+        font-size: 1.08rem;
+        margin-top: 1.25rem;
     }
 
     .about-feature-icon {
@@ -819,6 +855,10 @@
     }
 
     /* About Section */
+    .about {
+        padding: 2rem 0;
+    }
+
     .about-main-title {
         font-size: 1.75rem;
     }
@@ -829,6 +869,11 @@
 
     .about-details {
         font-size: 0.9rem;
+    }
+
+    .about-slogan {
+        font-size: 1.05rem;
+        margin-top: 1.15rem;
     }
 
     .about-feature-card {
@@ -955,6 +1000,10 @@
     }
 
     /* About Section */
+    .about {
+        padding: 1.85rem 0;
+    }
+
     .about-main-title {
         font-size: 1.65rem;
     }
@@ -969,6 +1018,11 @@
 
     .about-details {
         font-size: 0.88rem;
+    }
+
+    .about-slogan {
+        font-size: 1rem;
+        margin-top: 1rem;
     }
 
     .about-features-grid {
@@ -1074,6 +1128,10 @@
     }
 
     /* About Section */
+    .about {
+        padding: 1.75rem 0;
+    }
+
     .about-main-title {
         font-size: 1.5rem;
     }
@@ -1084,7 +1142,7 @@
     }
 
     .about-content-text {
-        margin-bottom: 1.85rem;
+        margin-bottom: 1.25rem;
     }
 
     .about-intro {
@@ -1093,6 +1151,11 @@
 
     .about-details {
         font-size: 0.85rem;
+    }
+
+    .about-slogan {
+        font-size: 0.95rem;
+        margin-top: 0.95rem;
     }
 
     .about-features-grid {

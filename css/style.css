@@ -287,6 +287,7 @@ section {
 
 .about {
     background-color: var(--bg-white);
+    padding: 4.5rem 0;
 }
 
 .about-header {
@@ -313,7 +314,7 @@ section {
 
 .about-content-text {
     max-width: 900px;
-    margin: 0 auto 4rem;
+    margin: 0 auto 2rem;
     text-align: center;
 }
 
@@ -330,6 +331,17 @@ section {
     line-height: 1.8;
     color: var(--text-dark);
     margin-bottom: 1.5rem;
+}
+
+.about-slogan {
+    font-size: 1.35rem;
+    line-height: 1.8;
+    color: #A88A4D;
+    text-align: center;
+    margin-top: 2rem;
+    margin-bottom: 0;
+    font-style: italic;
+    font-family: Georgia, 'Times New Roman', Times, serif;
 }
 
 .about-features-grid {
