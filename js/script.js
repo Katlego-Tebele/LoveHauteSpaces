@@ -440,24 +440,16 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     // ==========================
-    // PAGE LOAD ANIMATION
-    // ==========================
-
-    window.addEventListener('load', () => {
-        document.body.style.opacity = '0';
-        setTimeout(() => {
-            document.body.style.transition = 'opacity 0.5s ease';
-            document.body.style.opacity = '1';
-        }, 100);
-    });
-
-    // ==========================
     // PERFORMANCE: LAZY LOADING OPTIMIZATION
     // ==========================
 
     // Add loading attribute to all images if not already set
+    // Except for critical hero background which should load immediately
     document.querySelectorAll('img:not([loading])').forEach(img => {
-        img.setAttribute('loading', 'lazy');
+        // Don't lazy load hero/critical images
+        if (!img.closest('.hero')) {
+            img.setAttribute('loading', 'lazy');
+        }
     });
 
 });
