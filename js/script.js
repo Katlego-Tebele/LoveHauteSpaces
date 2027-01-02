@@ -72,28 +72,38 @@ document.addEventListener('DOMContentLoaded', function() {
         // Upholstered Furniture - Headboards
         { src: 'images/headboard-1.jpeg', category: 'upholstered', alt: 'Elegant Upholstered Headboard 1' },
         { src: 'images/headboard-2.jpeg', category: 'upholstered', alt: 'Elegant Upholstered Headboard 2' },
+        { src: 'images/headboad.jpeg', category: 'upholstered', alt: 'Elegant Upholstered Headboard 3' },
+        { src: 'images/headboad2.jpeg', category: 'upholstered', alt: 'Elegant Upholstered Headboard 4' },
+        { src: 'images/gallery/Headboards.jpeg', category: 'upholstered', alt: 'Beautiful Headboard Design' },
         
         // Upholstered Furniture - Ottomans
         { src: 'images/ottoman-1.jpeg', category: 'upholstered', alt: 'Stylish Ottoman 1' },
         { src: 'images/ottoman-2.jpeg', category: 'upholstered', alt: 'Stylish Ottoman 2' },
         { src: 'images/ottoman-3.jpeg', category: 'upholstered', alt: 'Stylish Ottoman 3' },
+        { src: 'images/gallery/ottamans.webp', category: 'upholstered', alt: 'Elegant Ottoman Collection' },
         
         // Upholstered Furniture - Side Tables
         { src: 'images/bedside-table.jpeg', category: 'upholstered', alt: 'Modern Side Table 1' },
         { src: 'images/bedside-table-2.jpeg', category: 'upholstered', alt: 'Modern Side Table 2' },
         { src: 'images/bedside-table-3.jpeg', category: 'upholstered', alt: 'Modern Side Table 3' },
+        { src: 'images/gallery/sidetatble.jpg', category: 'upholstered', alt: 'Contemporary Side Table' },
         
         // Upholstered Furniture - Chest of Drawers
         { src: 'images/chest-of-drawers-1.jpeg', category: 'upholstered', alt: 'Chest of Drawers 1' },
         { src: 'images/chest-of-drawers-2.jpeg', category: 'upholstered', alt: 'Chest of Drawers 2' },
         { src: 'images/chest-of-drawers-3.jpeg', category: 'upholstered', alt: 'Chest of Drawers 3' },
+        { src: 'images/gallery/chestofdrawers.jpeg', category: 'upholstered', alt: 'Stylish Chest of Drawers' },
+        { src: 'images/gallery/drawer-1.jpg', category: 'upholstered', alt: 'Modern Drawer Design' },
         
         // Kitchens
         { src: 'images/kitchen-1.jpeg', category: 'kitchens', alt: 'Custom Kitchen Cabinetry' },
+        { src: 'images/kitchens.jpg', category: 'kitchens', alt: 'Modern Kitchen Design' },
+        { src: 'images/gallery/Kitchens.jpeg', category: 'kitchens', alt: 'Beautiful Kitchen Installation' },
         
         // Bathroom Vanities
         { src: 'images/bathroom-1.jpeg', category: 'bathroom', alt: 'Bathroom Vanity Unit 1' },
         { src: 'images/bathroom-2.jpeg', category: 'bathroom', alt: 'Bathroom Vanity Unit 2' },
+        { src: 'images/gallery/bathroomvanitity.webp', category: 'bathroom', alt: 'Elegant Bathroom Vanity' },
         
         // Custom Cabinets (TV Stands, Office Cabinets)
         { src: 'images/gallery/TVStands.jpeg', category: 'cabinets', alt: 'Modern TV Stand' },
@@ -101,7 +111,8 @@ document.addEventListener('DOMContentLoaded', function() {
         
         // Wardrobes
         { src: 'images/wardrobe-1.jpeg', category: 'wardrobes', alt: 'Custom Wardrobe Design 1' },
-        { src: 'images/wardrobe-2.jpeg', category: 'wardrobes', alt: 'Custom Wardrobe Design 2' }
+        { src: 'images/wardrobe-2.jpeg', category: 'wardrobes', alt: 'Custom Wardrobe Design 2' },
+        { src: 'images/gallery/wardrobe-1.jpg', category: 'wardrobes', alt: 'Elegant Wardrobe Installation' }
     ];
 
     // Load gallery images
